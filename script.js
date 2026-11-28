@@ -1,8 +1,8 @@
 document.documentElement.classList.add('js');
 // PASTE link lagu Hannah Montana dari Spotify di sini (Spotify > lagu > Share > Copy link)
 // contoh: "https://open.spotify.com/track/XXXXXXXXXXXXXXXXXXXXXX"
-const SPOTIFY_URL="";
-const MUSIC_SRC=""; // isi dengan link mp3 lagu (mis. "musik.mp3")
+const SPOTIFY_URL="https://music.youtube.com/watch?v=FMs5j-EWd58";
+const MUSIC_SRC="hannahmontana.mp3"; // isi dengan link mp3 lagu (mis. "musik.mp3")
 const START_DAY=4, DAYS=31, HEART_DATE=1; // 1 Agustus; START_DAY: 0=Min ... 4=Kam (sesuai video)
 const g=document.getElementById('calg');
 'SMTWTFS'.split('').forEach(d=>g.insertAdjacentHTML('beforeend','<span class="hd">'+d+'</span>'));
